@@ -1,0 +1,5 @@
+{
+  "name": "Lila's Jungle Adventure Maker",
+  "description": "An interactive children's e-book generator featuring Lila, Toto, and Nino. Generate and edit illustrations using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
